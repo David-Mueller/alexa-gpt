@@ -1,0 +1,7 @@
+.venv/
+lambda/config.py
+.venv/
+venv2/
+.idea/
+.cursor/
+__pycache__/

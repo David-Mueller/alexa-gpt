@@ -144,11 +144,18 @@
         },
         "apis": {
             "custom": {
-				"endpoint": {
-					"sourceDir": "lambda",
-					"uri": "ask-custom-helloworld-classes-default"
-				}
-			}
+                "endpoint": {
+                    "sourceDir": "lambda",
+                    "uri": "ask-custom-helloworld-classes-default"
+                },
+                "interfaces": [
+                    {
+                        "type": "AlexaInterface",
+                        "name": "AMAZON.Notifications",
+                        "version": "1.0"
+                    }
+                ]
+            }
         },
         "manifestVersion": "1.0"
     }
